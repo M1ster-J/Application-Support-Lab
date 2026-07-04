@@ -1,4 +1,4 @@
-# Application Support Troubleshooting Lab
+# Application Support Lab
 
 I built this to practice working through application issues, checking the evidence, and explaining what happened clearly.
 
