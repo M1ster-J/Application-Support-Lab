@@ -1,0 +1,4 @@
+2026-07-04 09:14:22 INFO login_attempt username=j.smith status=success auth_provider=okta
+2026-07-04 09:14:23 WARN access_denied username=j.smith app=support-dashboard reason=missing_group required_group=support_dashboard_users
+2026-07-04 09:15:01 INFO login_attempt username=j.smith status=success auth_provider=okta
+2026-07-04 09:15:02 WARN access_denied username=j.smith app=support-dashboard reason=missing_group required_group=support_dashboard_users

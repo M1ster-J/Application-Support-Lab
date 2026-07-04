@@ -1,0 +1,6 @@
+2026-07-04 13:56:44 ERROR request_timeout request_id=REQ-10024 path=/customer/search status=504 duration_ms=30000 downstream=customer-profile-api
+2026-07-04 13:58:19 ERROR request_timeout request_id=REQ-10025 path=/customer/search status=504 duration_ms=30000 downstream=customer-profile-api
+2026-07-04 14:00:02 ERROR request_timeout request_id=REQ-10026 path=/customer/search status=504 duration_ms=30000 downstream=customer-profile-api
+2026-07-04 14:01:40 ERROR request_timeout request_id=REQ-10027 path=/customer/search status=504 duration_ms=30000 downstream=customer-profile-api
+2026-07-04 14:03:55 ERROR request_timeout request_id=REQ-10029 path=/customer/search status=504 duration_ms=30000 downstream=customer-profile-api
+2026-07-04 14:06:48 ERROR request_timeout request_id=REQ-10031 path=/customer/search status=504 duration_ms=30000 downstream=customer-profile-api

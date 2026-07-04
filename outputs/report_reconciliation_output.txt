@@ -1,0 +1,11 @@
+completed_before_cutoff
+-----------------------
+139                    
+current_completed_count
+-----------------------
+142                    
+work_item_id  completed_at         owner  
+------------  -------------------  -------
+WI-140        2026-07-04 05:02:10  support
+WI-141        2026-07-04 05:03:44  support
+WI-142        2026-07-04 05:04:58  support

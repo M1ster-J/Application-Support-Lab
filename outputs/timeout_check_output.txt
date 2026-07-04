@@ -1,0 +1,28 @@
+Access denied findings:
+- username=j.smith app=support-dashboard reason=missing_group required_group=support_dashboard_users
+- username=j.smith app=support-dashboard reason=missing_group required_group=support_dashboard_users
+
+Timeout findings:
+- request_id=REQ-10024 path=/customer/search duration_ms=30000 downstream=customer-profile-api
+- request_id=REQ-10025 path=/customer/search duration_ms=30000 downstream=customer-profile-api
+- request_id=REQ-10026 path=/customer/search duration_ms=30000 downstream=customer-profile-api
+- request_id=REQ-10027 path=/customer/search duration_ms=30000 downstream=customer-profile-api
+- request_id=REQ-10029 path=/customer/search duration_ms=30000 downstream=customer-profile-api
+- request_id=REQ-10031 path=/customer/search duration_ms=30000 downstream=customer-profile-api
+request_id  request_time         endpoint          status_code  duration_ms  downstream          
+----------  -------------------  ----------------  -----------  -----------  --------------------
+REQ-10024   2026-07-04 13:56:44  /customer/search  504          30000        customer-profile-api
+REQ-10025   2026-07-04 13:58:19  /customer/search  504          30000        customer-profile-api
+REQ-10026   2026-07-04 14:00:02  /customer/search  504          30000        customer-profile-api
+REQ-10027   2026-07-04 14:01:40  /customer/search  504          30000        customer-profile-api
+REQ-10029   2026-07-04 14:03:55  /customer/search  504          30000        customer-profile-api
+REQ-10031   2026-07-04 14:06:48  /customer/search  504          30000        customer-profile-api
+endpoint          status_code  error_count
+----------------  -----------  -----------
+/customer/search  504          6          
+/customer/search  502          1          
+endpoint          average_duration_ms  max_duration_ms  request_count
+----------------  -------------------  ---------------  -------------
+/customer/search  21864.78             30000            9            
+/account/summary  1188.0               1188             1            
+/orders/recent    890.0                904              2            

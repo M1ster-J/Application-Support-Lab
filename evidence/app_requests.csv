@@ -1,0 +1,13 @@
+request_id,request_time,endpoint,status_code,duration_ms,downstream
+REQ-10021,2026-07-04 13:52:11,/customer/search,200,1842,customer-profile-api
+REQ-10022,2026-07-04 13:53:08,/orders/recent,200,904,
+REQ-10023,2026-07-04 13:54:31,/customer/search,200,2301,customer-profile-api
+REQ-10024,2026-07-04 13:56:44,/customer/search,504,30000,customer-profile-api
+REQ-10025,2026-07-04 13:58:19,/customer/search,504,30000,customer-profile-api
+REQ-10026,2026-07-04 14:00:02,/customer/search,504,30000,customer-profile-api
+REQ-10027,2026-07-04 14:01:40,/customer/search,504,30000,customer-profile-api
+REQ-10028,2026-07-04 14:02:18,/account/summary,200,1188,
+REQ-10029,2026-07-04 14:03:55,/customer/search,504,30000,customer-profile-api
+REQ-10030,2026-07-04 14:05:21,/customer/search,502,12640,customer-profile-api
+REQ-10031,2026-07-04 14:06:48,/customer/search,504,30000,customer-profile-api
+REQ-10032,2026-07-04 14:08:12,/orders/recent,200,876,

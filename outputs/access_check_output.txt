@@ -1,0 +1,10 @@
+username  account_status
+--------  --------------
+j.smith   active        
+username  group_name           
+--------  ---------------------
+j.smith   customer_lookup_users
+j.smith   portal_users         
+username  support_dashboard_access
+--------  ------------------------
+j.smith   MISSING_ACCESS          
